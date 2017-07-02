@@ -3,7 +3,7 @@ The goal of this wiki is to document and capture reference information related t
 
 ## Projects
 ### Manned Vehicles
-* [[LLoyd: Electric Motorcycle|LLoyd: Electric Motorcyle]]
+* [[LLoyd: Electric Motorcycle|LLoyd]]
 * Motorized Dorm Chair
 * Motorized School Desk
 * Electric Skateboard
